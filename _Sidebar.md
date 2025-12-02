@@ -13,16 +13,15 @@
 - [Mejores Prácticas](Guia-Estudiantes#-mejores-prácticas)
 
 #### 🟢 [Tutores](Guia-Tutores)
-- [Revisar Anteproyectos](Guia-Tutores#-fase-1-revisión-de-anteproyectos)
-- [Gestionar Estudiantes](Guia-Tutores#-mis-estudiantes)
-- [Asignar Tareas](Guia-Tutores#-fase-3-asignación-y-seguimiento-de-tareas)
-- [Flujo de Aprobación](Guia-Tutores#-flujo-de-aprobación)
+- [Revisar Anteproyectos](Guia-Tutores#-21-flujo-de-revisión)
+- [Seguimiento de Proyectos](Guia-Tutores#-3-seguimiento-de-proyectos-kanban)
+- [Supervisión de Tareas](Guia-Tutores#-31-supervisión-de-tareas)
+- [Finalización](Guia-Tutores#-4-finalización-del-proyecto)
 
 #### 🔴 [Administradores](Guia-Administradores)
-- [Gestión de Usuarios](Guia-Administradores#-gestión-de-usuarios)
-- [Configuración](Guia-Administradores#-configuración-del-sistema)
-- [Seguridad](Guia-Administradores#-seguridad-y-cumplimiento)
-- [Soporte](Guia-Administradores#-resolución-de-problemas-comunes)
+- [Gestión de Usuarios](Guia-Administradores#-2-gestión-de-usuarios-y-roles)
+- [Supervisión Global](Guia-Administradores#-3-supervisión-global-de-proyectos)
+- [Configuración](Guia-Administradores#-4-configuración-del-sistema)
 
 ---
 

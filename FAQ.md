@@ -38,7 +38,7 @@ Los motivos más comunes son:
 2. Mejora los puntos señalados
 3. Reenvía el anteproyecto
 
-📖 [Criterios de evaluación](Guia-Tutores#-criterios-de-evaluación)
+📖 [Ver guía de tutores](Guia-Tutores)
 </details>
 
 <details>
@@ -144,7 +144,7 @@ Saludos,
 [Tu nombre]
 ```
 
-📖 [Plantillas de feedback](Guia-Tutores#plantillas-útiles)
+📖 [Ver guía de tutores](Guia-Tutores)
 </details>
 
 <details>
@@ -158,7 +158,7 @@ Evalúa estos aspectos:
 - ✅ **Claridad**: ¿La descripción es suficientemente detallada?
 - ✅ **Originalidad**: ¿Aporta valor de aprendizaje?
 
-📖 [Criterios detallados](Guia-Tutores#-criterios-de-evaluación)
+📖 [Ver guía de tutores](Guia-Tutores)
 </details>
 
 ---
@@ -179,7 +179,7 @@ Evalúa estos aspectos:
    - Prioridad
 5. Guarda y asigna
 
-📖 [Guía de asignación de tareas](Guia-Tutores#-fase-3-asignación-y-seguimiento-de-tareas)
+📖 [Ver guía de tutores](Guia-Tutores)
 </details>
 
 <details>
@@ -199,7 +199,7 @@ Evalúa estos aspectos:
 > - [ ] Opción "Recuperar contraseña"
 > - [ ] UI responsive
 
-📖 [Plantilla de tareas](Guia-Tutores#plantilla-tarea-bien-definida)
+📖 [Ver guía de tutores](Guia-Tutores)
 </details>
 
 ---
@@ -224,7 +224,7 @@ Evalúa estos aspectos:
 3. Sube el archivo
 4. Valida y confirma
 
-📖 [Guía de gestión de usuarios](Guia-Administradores#-gestión-de-usuarios)
+📖 [Ver guía de administradores](Guia-Administradores)
 </details>
 
 <details>
@@ -242,7 +242,7 @@ email,full_name,department,specialization
 tutor.lopez@cifpcarlos3.es,María López Sánchez,Informática,Desarrollo Web
 ```
 
-📖 [Guía de importación CSV](Guia-Administradores#importación-masiva-de-usuarios)
+📖 [Ver guía de administradores](Guia-Administradores)
 </details>
 
 <details>
@@ -256,7 +256,7 @@ tutor.lopez@cifpcarlos3.es,María López Sánchez,Informática,Desarrollo Web
 
 **Nota**: El usuario será desconectado inmediatamente.
 
-📖 [Editar usuarios](Guia-Administradores#editar-usuario)
+📖 [Ver guía de administradores](Guia-Administradores)
 </details>
 
 ---
@@ -272,7 +272,7 @@ tutor.lopez@cifpcarlos3.es,María López Sánchez,Informática,Desarrollo Web
 
 **Frecuencia recomendada**: Diaria automática
 
-📖 [Guía de backups](Guia-Administradores#backups-regulares)
+📖 [Ver guía de administradores](Guia-Administradores)
 </details>
 
 <details>
@@ -290,7 +290,7 @@ tutor.lopez@cifpcarlos3.es,María López Sánchez,Informática,Desarrollo Web
 - Limpiar logs antiguos
 - Reiniciar servicios
 
-📖 [Resolución de problemas](Guia-Administradores#problema-4-sistema-lento-o-con-errores)
+📖 [Ver guía de administradores](Guia-Administradores)
 </details>
 
 ---

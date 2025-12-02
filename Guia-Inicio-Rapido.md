@@ -211,7 +211,7 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
    - 💬 **Comentar**: Para pedir aclaraciones
 
 ⏱️ **Tiempo estimado**: 10-15 minutos por anteproyecto  
-📖 [Guía detallada](Guia-Tutores#-fase-1-revisión-de-anteproyectos)
+📖 [Ver guía de tutores](Guia-Tutores)
 
 ---
 
@@ -225,7 +225,7 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
    - Progreso general
 
 ⏱️ **Tiempo estimado**: 5 minutos  
-📖 [Guía detallada](Guia-Tutores#-mis-estudiantes)
+📖 [Ver guía de tutores](Guia-Tutores)
 
 ---
 
@@ -241,7 +241,7 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
 3. Identifica si hay algo que requiera atención inmediata
 
 ⏱️ **Tiempo estimado**: 3 minutos  
-📖 [Guía detallada](Guia-Administradores#-fase-2-supervisión-del-sistema)
+📖 [Ver guía de administradores](Guia-Administradores)
 
 ---
 
@@ -254,7 +254,7 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
 5. El usuario recibirá un email con sus credenciales
 
 ⏱️ **Tiempo estimado**: 3-5 minutos  
-📖 [Guía detallada](Guia-Administradores#crear-usuario)
+📖 [Ver guía de administradores](Guia-Administradores)
 
 ---
 
@@ -268,7 +268,7 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
 3. Ajusta si es necesario
 
 ⏱️ **Tiempo estimado**: 5 minutos  
-📖 [Guía detallada](Guia-Administradores#-configuración-del-sistema)
+📖 [Ver guía de administradores](Guia-Administradores)
 
 ---
 

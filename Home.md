@@ -28,12 +28,10 @@ Selecciona tu rol para acceder a la guía correspondiente:
 ¿Eres tutor? Aprende cómo supervisar estudiantes y gestionar proyectos:
 
 - 📖 **[Guía Completa para Tutores](Guia-Tutores)** ← Empieza aquí
-- 📝 [Revisar anteproyectos](Guia-Tutores#-fase-1-revisión-de-anteproyectos)
-- 👥 [Gestionar estudiantes](Guia-Tutores#-fase-2-gestión-de-estudiantes)
-- ✅ [Asignar y revisar tareas](Guia-Tutores#-fase-3-asignación-y-seguimiento-de-tareas)
-- ⚖️ [Flujo de aprobación](Guia-Tutores#-flujo-de-aprobación)
-- 📊 [Mejores prácticas](Guia-Tutores#-mejores-prácticas)
-- 📚 [Plantillas útiles](Guia-Tutores#-plantillas-útiles)
+- 📝 [Revisar anteproyectos](Guia-Tutores#-21-flujo-de-revisión)
+- 👥 [Seguimiento de proyectos](Guia-Tutores#-3-seguimiento-de-proyectos-kanban)
+- ✅ [Supervisión de tareas](Guia-Tutores#-31-supervisión-de-tareas)
+- ⚖️ [Finalización del proyecto](Guia-Tutores#-4-finalización-del-proyecto)
 
 ---
 
@@ -42,11 +40,9 @@ Selecciona tu rol para acceder a la guía correspondiente:
 ¿Eres administrador? Gestiona el sistema y los usuarios:
 
 - 📖 **[Guía Completa para Administradores](Guia-Administradores)** ← Empieza aquí
-- 👥 [Gestión de usuarios](Guia-Administradores#-gestión-de-usuarios)
-- 📊 [Supervisión del sistema](Guia-Administradores#-fase-2-supervisión-del-sistema)
-- ⚙️ [Configuración](Guia-Administradores#-configuración-del-sistema)
-- 🔐 [Seguridad y cumplimiento](Guia-Administradores#-seguridad-y-cumplimiento)
-- 🔧 [Resolución de problemas](Guia-Administradores#-resolución-de-problemas-comunes)
+- 👥 [Gestión de usuarios](Guia-Administradores#-2-gestión-de-usuarios-y-roles)
+- 📊 [Supervisión global](Guia-Administradores#-3-supervisión-global-de-proyectos)
+- ⚙️ [Configuración del sistema](Guia-Administradores#-4-configuración-del-sistema)
 
 ---
 
