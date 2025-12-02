@@ -78,7 +78,6 @@ Si pasa más de 3 días sin respuesta, contacta a tu tutor directamente.
 - 🔄 **En Progreso**: Estás trabajando en ella
 - 👀 **En Revisión**: Completada y enviada al tutor
 - ✅ **Completada**: Aprobada por el tutor
-- 🔧 **Requiere Cambios**: El tutor pidió modificaciones
 
 📖 [Ciclo de vida de tareas](Guia-Estudiantes#fase-3-gestión-de-tareas)
 </details>

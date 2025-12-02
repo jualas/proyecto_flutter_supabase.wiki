@@ -115,6 +115,7 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
 ☰ Menú
 ├─ 📊 Dashboard
 ├─ 🔔 Notificaciones
+├─ 💬 Mensajes
 ├─ 📋 Anteproyectos
 ├─ 📁 Proyectos
 ├─ ✅ Tareas
@@ -127,9 +128,10 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
 ```
 ☰ Menú
 ├─ 📊 Dashboard
-├─ 🔔 Notificaciones
-├─ 📋 Anteproyectos
 ├─ 👥 Mis Estudiantes
+├─ 🔔 Notificaciones
+├─ 💬 Mensajes
+├─ 📋 Anteproyectos
 ├─ ⚖️ Flujo de Aprobación
 └─ ❓ Guía de Uso
 ```
