@@ -28,10 +28,12 @@ Selecciona tu rol para acceder a la guía correspondiente:
 ¿Eres tutor? Aprende cómo supervisar estudiantes y gestionar proyectos:
 
 - 📖 **[Guía Completa para Tutores](Guia-Tutores)** ← Empieza aquí
-- 📝 [Revisar anteproyectos](Guia-Tutores#-21-flujo-de-revisión)
-- 👥 [Seguimiento de proyectos](Guia-Tutores#-3-seguimiento-de-proyectos-kanban)
-- ✅ [Supervisión de tareas](Guia-Tutores#-31-supervisión-de-tareas)
-- ⚖️ [Finalización del proyecto](Guia-Tutores#-4-finalización-del-proyecto)
+- 📝 [Revisar anteproyectos](Guia-Tutores#-fase-1-revisión-de-anteproyectos)
+- 👥 [Gestionar estudiantes](Guia-Tutores#-fase-2-gestión-de-estudiantes)
+- ✅ [Asignar y revisar tareas](Guia-Tutores#-fase-3-asignación-y-seguimiento-de-tareas)
+- ⚖️ [Flujo de aprobación](Guia-Tutores#-flujo-de-aprobación)
+- 📊 [Mejores prácticas](Guia-Tutores#-mejores-prácticas)
+- 📚 [Plantillas útiles](Guia-Tutores#-plantillas-útiles)
 
 ---
 
@@ -40,9 +42,11 @@ Selecciona tu rol para acceder a la guía correspondiente:
 ¿Eres administrador? Gestiona el sistema y los usuarios:
 
 - 📖 **[Guía Completa para Administradores](Guia-Administradores)** ← Empieza aquí
-- 👥 [Gestión de usuarios](Guia-Administradores#-2-gestión-de-usuarios-y-roles)
-- 📊 [Supervisión global](Guia-Administradores#-3-supervisión-global-de-proyectos)
-- ⚙️ [Configuración del sistema](Guia-Administradores#-4-configuración-del-sistema)
+- 👥 [Gestión de usuarios](Guia-Administradores#-gestión-de-usuarios)
+- 📊 [Supervisión del sistema](Guia-Administradores#-fase-2-supervisión-del-sistema)
+- ⚙️ [Configuración](Guia-Administradores#-configuración-del-sistema)
+- 🔐 [Seguridad y cumplimiento](Guia-Administradores#-seguridad-y-cumplimiento)
+- 🔧 [Resolución de problemas](Guia-Administradores#-resolución-de-problemas-comunes)
 
 ---
 
@@ -50,10 +54,31 @@ Selecciona tu rol para acceder a la guía correspondiente:
 
 Para desarrolladores y personal técnico:
 
-- 🏗️ [**01. Arquitectura**](01-Arquitectura) - Arquitectura y especificación funcional
-- 🗄️ [**02. Base de Datos**](02-Base-de-Datos) - Modelo de datos y migraciones
-- 🛠️ [**03. Guía de Desarrollo**](03-Guia-Desarrollo) - Configuración y desarrollo
-- 📁 [**04. Estructura de Código**](04-Estructura-Codigo) - Organización del frontend
+### 🏗️ Arquitectura y Desarrollo
+- 🏗️ [**Arquitectura del Sistema**](01-Arquitectura) - Visión técnica general
+- 💾 [**Base de Datos**](02-Base-de-Datos) - Modelo de datos y RLS
+- 🔧 [**Guía de Desarrollo**](03-Guia-Desarrollo) - Configuración del entorno
+- 📁 [**Estructura del Código**](04-Estructura-Codigo) - Organización del proyecto
+- 🔐 [**Arquitectura de Autenticación**](Arquitectura-Autenticacion) - Sistema de login y roles
+- 📝 [**Registro de Usuarios por Roles**](Registro-Usuarios) - Lógica de registro
+- 🚀 [**Guía de Despliegue VPS Debian**](Guia-Despliegue) - Instalación y configuración
+
+### 🔄 Ciclos de Vida
+
+Documentación detallada de los flujos de trabajo y procesos del sistema:
+
+#### 🔐 Autenticación y Sesión
+- [**Ciclo de Vida del Login**](Ciclo-Vida-Login) - Proceso completo de autenticación, desde la inicialización hasta el manejo de multisesiones
+
+#### 👥 Roles de Usuario
+- [**Ciclo de Vida del Administrador**](Ciclo-Vida-Administrador) - Flujo de trabajo completo del administrador
+- [**Ciclo de Vida del Tutor**](Ciclo-Vida-Tutor) - Flujo de trabajo completo del tutor
+- [**Ciclo de Vida del Estudiante**](Ciclo-Vida-Estudiante) - Flujo de trabajo completo del estudiante
+
+#### 📋 Objetos de Negocio
+- [**Ciclo de Vida del Anteproyecto**](Ciclo-Vida-Anteproyecto) - Estados y transiciones del anteproyecto
+- [**Ciclo de Vida del Proyecto**](Ciclo-Vida-Proyecto) - Estados y transiciones del proyecto
+- [**Ciclo de Vida de la Tarea**](Ciclo-Vida-Tarea) - Estados y transiciones de la tarea
 
 ---
 
@@ -65,7 +90,7 @@ Para desarrolladores y personal técnico:
 2. Consulta las **[Preguntas Frecuentes (FAQ)](FAQ)**
 3. Revisa la **[Guía de Inicio Rápido](Guia-Inicio-Rapido)**
 4. Contacta a tu **tutor o administrador**
-5. Reporta un problema en **[Issues](https://github.com/elmosca/proyecto_flutter_supabase/issues)**
+5. Reporta un problema en **[Issues](https://github.com/USUARIO/REPO/issues)**
 
 ### 📞 Canales de Soporte
 
@@ -145,7 +170,7 @@ Para desarrolladores y personal técnico:
 
 ¿Encontraste útil esta documentación? ¿Tienes sugerencias de mejora?
 
-- Deja tus comentarios en [Issues](https://github.com/elmosca/proyecto_flutter_supabase/issues)
+- Deja tus comentarios en [Issues](https://github.com/USUARIO/REPO/issues)
 - Contacta al equipo de desarrollo
 
 ---

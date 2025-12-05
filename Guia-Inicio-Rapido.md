@@ -115,7 +115,6 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
 ☰ Menú
 ├─ 📊 Dashboard
 ├─ 🔔 Notificaciones
-├─ 💬 Mensajes
 ├─ 📋 Anteproyectos
 ├─ 📁 Proyectos
 ├─ ✅ Tareas
@@ -128,10 +127,9 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
 ```
 ☰ Menú
 ├─ 📊 Dashboard
-├─ 👥 Mis Estudiantes
 ├─ 🔔 Notificaciones
-├─ 💬 Mensajes
 ├─ 📋 Anteproyectos
+├─ 👥 Mis Estudiantes
 ├─ ⚖️ Flujo de Aprobación
 └─ ❓ Guía de Uso
 ```
@@ -211,7 +209,7 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
    - 💬 **Comentar**: Para pedir aclaraciones
 
 ⏱️ **Tiempo estimado**: 10-15 minutos por anteproyecto  
-📖 [Ver guía de tutores](Guia-Tutores)
+📖 [Guía detallada](Guia-Tutores#-fase-1-revisión-de-anteproyectos)
 
 ---
 
@@ -225,7 +223,7 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
    - Progreso general
 
 ⏱️ **Tiempo estimado**: 5 minutos  
-📖 [Ver guía de tutores](Guia-Tutores)
+📖 [Guía detallada](Guia-Tutores#-mis-estudiantes)
 
 ---
 
@@ -241,7 +239,7 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
 3. Identifica si hay algo que requiera atención inmediata
 
 ⏱️ **Tiempo estimado**: 3 minutos  
-📖 [Ver guía de administradores](Guia-Administradores)
+📖 [Guía detallada](Guia-Administradores#-fase-2-supervisión-del-sistema)
 
 ---
 
@@ -254,7 +252,7 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
 5. El usuario recibirá un email con sus credenciales
 
 ⏱️ **Tiempo estimado**: 3-5 minutos  
-📖 [Ver guía de administradores](Guia-Administradores)
+📖 [Guía detallada](Guia-Administradores#crear-usuario)
 
 ---
 
@@ -268,7 +266,7 @@ Haz clic en el **ícono del menú** (☰) en la esquina superior izquierda para 
 3. Ajusta si es necesario
 
 ⏱️ **Tiempo estimado**: 5 minutos  
-📖 [Ver guía de administradores](Guia-Administradores)
+📖 [Guía detallada](Guia-Administradores#-configuración-del-sistema)
 
 ---
 
@@ -324,7 +322,7 @@ Si tienes problemas o preguntas:
 
 4. 💬 **Contacta a tu tutor/administrador**
 
-5. 🐛 **Reporta problemas técnicos** en [Issues](https://github.com/elmosca/proyecto_flutter_supabase/issues)
+5. 🐛 **Reporta problemas técnicos** en [Issues](https://github.com/USUARIO/REPO/issues)
 
 ---
 

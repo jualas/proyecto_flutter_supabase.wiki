@@ -40,8 +40,7 @@ Como **estudiante**, eres el responsable principal de:
 ```
 
 **Estados posibles de tu anteproyecto:**
-- 📝 **Borrador**: Estás editando tu anteproyecto (aún no enviado)
-- 📤 **Enviado**: Ya enviaste tu anteproyecto a revisión
+- 🟡 **Pendiente**: Esperando revisión del tutor
 - 🔵 **En Revisión**: El tutor está evaluando tu anteproyecto
 - 🟢 **Aprobado**: ¡Felicidades! Puedes empezar con el proyecto
 - 🔴 **Rechazado**: Revisa los comentarios del tutor y mejora tu propuesta
@@ -87,6 +86,8 @@ Una vez aprobado tu anteproyecto:
 
 ```
 Pendiente → En Progreso → En Revisión → Completada
+              ↑              ↓
+              ←─ Requiere Cambios
 ```
 
 **Tus responsabilidades:**
@@ -131,7 +132,6 @@ Al hacer clic en el ícono ☰ de la esquina superior izquierda, se abre el draw
 
 - 🏠 **Panel Principal** - Volver al Dashboard
 - 🔔 **Notificaciones** - Ver todas tus notificaciones
-- 💬 **Mensajes** - Chat con tu tutor
 - 📋 **Anteproyectos** - Gestionar tus anteproyectos
 - 📁 **Proyectos** - Ver tus proyectos aprobados
 - ✅ **Tareas** - Gestionar tus tareas
@@ -365,7 +365,7 @@ Mantente informado de todos los eventos importantes.
 - 📨 **Nuevo mensaje**: Tu tutor te ha enviado un mensaje
 - ⏰ **Fecha límite próxima**: Una tarea está por vencer (24-48h)
 - 🏆 **Tarea completada**: Tu tutor aprobó una tarea
-- 💬 **Nuevo mensaje del tutor**: Tu tutor te ha enviado un mensaje
+- 🔄 **Requiere cambios**: Tu tutor solicita modificaciones en una tarea
 
 #### **¿Cómo gestionar notificaciones?**
 
@@ -577,7 +577,7 @@ Para problemas técnicos del sistema:
 
 **¿Cómo obtener soporte?**
 - Contacta al administrador del sistema
-- Reporta en [Issues del proyecto](https://github.com/elmosca/proyecto_flutter_supabase/issues)
+- Reporta en [Issues del proyecto](https://github.com/USUARIO/REPO/issues)
 
 ---
 

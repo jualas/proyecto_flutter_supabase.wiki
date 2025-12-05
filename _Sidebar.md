@@ -13,24 +13,45 @@
 - [Mejores Prácticas](Guia-Estudiantes#-mejores-prácticas)
 
 #### 🟢 [Tutores](Guia-Tutores)
-- [Revisar Anteproyectos](Guia-Tutores#-21-flujo-de-revisión)
-- [Seguimiento de Proyectos](Guia-Tutores#-3-seguimiento-de-proyectos-kanban)
-- [Supervisión de Tareas](Guia-Tutores#-31-supervisión-de-tareas)
-- [Finalización](Guia-Tutores#-4-finalización-del-proyecto)
+- [Revisar Anteproyectos](Guia-Tutores#-fase-1-revisión-de-anteproyectos)
+- [Gestionar Estudiantes](Guia-Tutores#-mis-estudiantes)
+- [Asignar Tareas](Guia-Tutores#-fase-3-asignación-y-seguimiento-de-tareas)
+- [Flujo de Aprobación](Guia-Tutores#-flujo-de-aprobación)
 
 #### 🔴 [Administradores](Guia-Administradores)
-- [Gestión de Usuarios](Guia-Administradores#-2-gestión-de-usuarios-y-roles)
-- [Supervisión Global](Guia-Administradores#-3-supervisión-global-de-proyectos)
-- [Configuración](Guia-Administradores#-4-configuración-del-sistema)
+- [Gestión de Usuarios](Guia-Administradores#-gestión-de-usuarios)
+- [Configuración](Guia-Administradores#-configuración-del-sistema)
+- [Seguridad](Guia-Administradores#-seguridad-y-cumplimiento)
+- [Soporte](Guia-Administradores#-resolución-de-problemas-comunes)
 
 ---
 
 ### 🛠️ Documentación Técnica
 
-- [🏗️ Arquitectura](01-Arquitectura)
-- [🗄️ Base de Datos](02-Base-de-Datos)
-- [🛠️ Guía de Desarrollo](03-Guia-Desarrollo)
-- [📁 Estructura de Código](04-Estructura-Codigo)
+- [🏗️ Arquitectura del Sistema](01-Arquitectura)
+- [💾 Base de Datos](02-Base-de-Datos)
+- [🔧 Guía de Desarrollo](03-Guia-Desarrollo)
+- [📁 Estructura del Código](04-Estructura-Codigo)
+- [🔐 Autenticación](Arquitectura-Autenticacion)
+- [📝 Registro de Usuarios](Registro-Usuarios)
+- [🚀 Despliegue VPS](Guia-Despliegue)
+
+---
+
+### 🔄 Ciclos de Vida
+
+#### 🔐 Autenticación y Sesión
+- [Ciclo de Vida del Login](Ciclo-Vida-Login)
+
+#### 👥 Roles de Usuario
+- [Ciclo de Vida del Administrador](Ciclo-Vida-Administrador)
+- [Ciclo de Vida del Tutor](Ciclo-Vida-Tutor)
+- [Ciclo de Vida del Estudiante](Ciclo-Vida-Estudiante)
+
+#### 📋 Objetos de Negocio
+- [Ciclo de Vida del Anteproyecto](Ciclo-Vida-Anteproyecto)
+- [Ciclo de Vida del Proyecto](Ciclo-Vida-Proyecto)
+- [Ciclo de Vida de la Tarea](Ciclo-Vida-Tarea)
 
 ---
 
@@ -44,9 +65,9 @@
 
 ### 🔗 Enlaces
 
-- [🐛 Reportar Issue](https://github.com/elmosca/proyecto_flutter_supabase/issues)
-- [💬 Discusiones](https://github.com/elmosca/proyecto_flutter_supabase/discussions)
-- [📦 Repositorio](https://github.com/elmosca/proyecto_flutter_supabase)
+- [🐛 Reportar Issue](https://github.com/USUARIO/REPO/issues)
+- [💬 Discusiones](https://github.com/USUARIO/REPO/discussions)
+- [📦 Repositorio](https://github.com/USUARIO/REPO)
 
 ---
 

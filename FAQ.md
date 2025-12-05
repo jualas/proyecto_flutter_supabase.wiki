@@ -38,7 +38,7 @@ Los motivos más comunes son:
 2. Mejora los puntos señalados
 3. Reenvía el anteproyecto
 
-📖 [Ver guía de tutores](Guia-Tutores)
+📖 [Criterios de evaluación](Guia-Tutores#-criterios-de-evaluación)
 </details>
 
 <details>
@@ -78,6 +78,7 @@ Si pasa más de 3 días sin respuesta, contacta a tu tutor directamente.
 - 🔄 **En Progreso**: Estás trabajando en ella
 - 👀 **En Revisión**: Completada y enviada al tutor
 - ✅ **Completada**: Aprobada por el tutor
+- 🔧 **Requiere Cambios**: El tutor pidió modificaciones
 
 📖 [Ciclo de vida de tareas](Guia-Estudiantes#fase-3-gestión-de-tareas)
 </details>
@@ -144,7 +145,7 @@ Saludos,
 [Tu nombre]
 ```
 
-📖 [Ver guía de tutores](Guia-Tutores)
+📖 [Plantillas de feedback](Guia-Tutores#plantillas-útiles)
 </details>
 
 <details>
@@ -158,7 +159,7 @@ Evalúa estos aspectos:
 - ✅ **Claridad**: ¿La descripción es suficientemente detallada?
 - ✅ **Originalidad**: ¿Aporta valor de aprendizaje?
 
-📖 [Ver guía de tutores](Guia-Tutores)
+📖 [Criterios detallados](Guia-Tutores#-criterios-de-evaluación)
 </details>
 
 ---
@@ -179,7 +180,7 @@ Evalúa estos aspectos:
    - Prioridad
 5. Guarda y asigna
 
-📖 [Ver guía de tutores](Guia-Tutores)
+📖 [Guía de asignación de tareas](Guia-Tutores#-fase-3-asignación-y-seguimiento-de-tareas)
 </details>
 
 <details>
@@ -199,7 +200,7 @@ Evalúa estos aspectos:
 > - [ ] Opción "Recuperar contraseña"
 > - [ ] UI responsive
 
-📖 [Ver guía de tutores](Guia-Tutores)
+📖 [Plantilla de tareas](Guia-Tutores#plantilla-tarea-bien-definida)
 </details>
 
 ---
@@ -224,7 +225,7 @@ Evalúa estos aspectos:
 3. Sube el archivo
 4. Valida y confirma
 
-📖 [Ver guía de administradores](Guia-Administradores)
+📖 [Guía de gestión de usuarios](Guia-Administradores#-gestión-de-usuarios)
 </details>
 
 <details>
@@ -242,7 +243,7 @@ email,full_name,department,specialization
 tutor.lopez@cifpcarlos3.es,María López Sánchez,Informática,Desarrollo Web
 ```
 
-📖 [Ver guía de administradores](Guia-Administradores)
+📖 [Guía de importación CSV](Guia-Administradores#importación-masiva-de-usuarios)
 </details>
 
 <details>
@@ -256,7 +257,7 @@ tutor.lopez@cifpcarlos3.es,María López Sánchez,Informática,Desarrollo Web
 
 **Nota**: El usuario será desconectado inmediatamente.
 
-📖 [Ver guía de administradores](Guia-Administradores)
+📖 [Editar usuarios](Guia-Administradores#editar-usuario)
 </details>
 
 ---
@@ -272,7 +273,7 @@ tutor.lopez@cifpcarlos3.es,María López Sánchez,Informática,Desarrollo Web
 
 **Frecuencia recomendada**: Diaria automática
 
-📖 [Ver guía de administradores](Guia-Administradores)
+📖 [Guía de backups](Guia-Administradores#backups-regulares)
 </details>
 
 <details>
@@ -290,7 +291,7 @@ tutor.lopez@cifpcarlos3.es,María López Sánchez,Informática,Desarrollo Web
 - Limpiar logs antiguos
 - Reiniciar servicios
 
-📖 [Ver guía de administradores](Guia-Administradores)
+📖 [Resolución de problemas](Guia-Administradores#problema-4-sistema-lento-o-con-errores)
 </details>
 
 ---
@@ -330,7 +331,7 @@ Sí, la aplicación es **responsive** y funciona en:
 <details>
 <summary><strong>¿Dónde puedo reportar un bug?</strong></summary>
 
-1. Ve a [GitHub Issues](https://github.com/elmosca/proyecto_flutter_supabase/issues)
+1. Ve a [GitHub Issues](https://github.com/USUARIO/REPO/issues)
 2. Haz clic en **"New Issue"**
 3. Describe el problema:
    - ¿Qué estabas haciendo?
@@ -346,8 +347,8 @@ Sí, la aplicación es **responsive** y funciona en:
 
 **Opciones:**
 
-1. **Reporta bugs**: [GitHub Issues](https://github.com/elmosca/proyecto_flutter_supabase/issues)
-2. **Sugiere mejoras**: [GitHub Discussions](https://github.com/elmosca/proyecto_flutter_supabase/discussions)
+1. **Reporta bugs**: [GitHub Issues](https://github.com/USUARIO/REPO/issues)
+2. **Sugiere mejoras**: [GitHub Discussions](https://github.com/USUARIO/REPO/discussions)
 3. **Contribuye código**: Fork + Pull Request
 4. **Mejora documentación**: Edita la wiki
 
@@ -362,7 +363,7 @@ Sí, la aplicación es **responsive** y funciona en:
 
 1. 🔎 **Busca en la wiki** (arriba a la derecha)
 2. 📖 **Lee la guía** de tu rol específico
-3. 💬 **Pregunta en [Discussions](https://github.com/elmosca/proyecto_flutter_supabase/discussions)**
+3. 💬 **Pregunta en [Discussions](https://github.com/USUARIO/REPO/discussions)**
 4. 📧 **Contacta a tu tutor/administrador**
 
 ---
@@ -377,5 +378,5 @@ Sí, la aplicación es **responsive** y funciona en:
 ---
 
 **📅 Última actualización**: Noviembre 2025  
-**❓ ¿Falta algo?**: [Sugiere una pregunta](https://github.com/elmosca/proyecto_flutter_supabase/discussions)
+**❓ ¿Falta algo?**: [Sugiere una pregunta](https://github.com/USUARIO/REPO/discussions)
 
