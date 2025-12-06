@@ -19,11 +19,13 @@ Este documento explica detalladamente el funcionamiento completo del ciclo de vi
 
 ## 1. Introducción
 
-Las tareas son las unidades de trabajo más pequeñas dentro de un proyecto. Permiten al estudiante dividir el proyecto en partes manejables y hacer un seguimiento detallado del progreso. Las tareas se organizan en un tablero Kanban y pasan por varios estados a medida que se completan.
+Las tareas son las unidades de trabajo más pequeñas dentro de un proyecto. **Las tareas son propiedad y responsabilidad exclusiva del estudiante**, permitiéndole dividir el proyecto en partes manejables y hacer un seguimiento detallado del progreso. Las tareas se organizan en un tablero Kanban y pasan por varios estados a medida que el estudiante las completa.
+
+**Importante**: Aunque el tutor puede visualizar las tareas de los proyectos que supervisa para seguimiento, las tareas son gestionadas completamente por el estudiante. El tutor no crea, edita ni gestiona tareas directamente.
 
 **Flujo general:**
 ```
-Creación → Pendiente → En Progreso → En Revisión → Completada
+Creación (por estudiante) → Pendiente → En Progreso → En Revisión → Completada
 ```
 
 ---
@@ -36,7 +38,7 @@ El modelo `Task` define los siguientes estados posibles:
 | :--- | :--- | :--- |
 | **Pendiente** | `pending` | La tarea está pendiente de iniciar. Es el estado inicial cuando se crea una nueva tarea. |
 | **En Progreso** | `in_progress` | La tarea está siendo trabajada actualmente por el estudiante. |
-| **En Revisión** | `under_review` | La tarea está completada y esperando revisión por el tutor. |
+| **En Revisión** | `under_review` | La tarea está completada y esperando revisión. |
 | **Completada** | `completed` | La tarea ha sido completada y revisada. |
 
 **Referencia de código:**
@@ -66,6 +68,8 @@ enum TaskStatus {
 ---
 
 ## 3. Creación de Tareas
+
+**Importante**: Las tareas son creadas y gestionadas exclusivamente por el estudiante. El estudiante es responsable de dividir su proyecto en tareas y gestionar su progreso.
 
 ### 3.1. Acceso al Formulario
 
@@ -273,8 +277,8 @@ Esta sección describe qué acciones provocan un cambio de estado.
 | Creación → `pending` | Crear tarea | Cuando se crea una nueva tarea, su estado inicial es `pending`. |
 | `pending` → `in_progress` | Iniciar tarea | El estudiante comienza a trabajar en la tarea. |
 | `in_progress` → `under_review` | Marcar para revisión | El estudiante completa la tarea y la marca para revisión. |
-| `under_review` → `completed` | Aprobar tarea | El tutor o el estudiante aprueba la tarea. |
-| `under_review` → `in_progress` | Solicitar cambios | El tutor solicita cambios y la tarea vuelve a progreso. |
+| `under_review` → `completed` | Aprobar tarea | El estudiante marca la tarea como completada. |
+| `under_review` → `in_progress` | Continuar trabajo | El estudiante vuelve a trabajar en la tarea si necesita hacer cambios. |
 | `completed` → `in_progress` | Reabrir tarea | La tarea se puede reabrir si es necesario. |
 
 **Referencia de código:**
@@ -552,7 +556,7 @@ try {
 
 ### 7.2. Asignación Manual
 
-El tutor o el estudiante pueden asignar tareas a otros usuarios:
+El estudiante puede asignar tareas a otros usuarios:
 
 ```dart
 Future<void> assignUserToTask(int taskId, int userId) async {
@@ -777,10 +781,10 @@ Las tareas se asignan a usuarios mediante la tabla `task_assignees`:
 
 ### 10.1. Row Level Security (RLS)
 
-Las políticas RLS aseguran que cada usuario solo vea sus propias tareas o las tareas de sus proyectos:
+Las políticas RLS aseguran que cada usuario solo vea y gestione sus propias tareas. Las tareas son propiedad del estudiante:
 
 ```sql
--- Política para que estudiantes vean solo sus tareas asignadas
+-- Política para que estudiantes vean y gestionen solo sus tareas asignadas
 CREATE POLICY "Students can view their assigned tasks" ON tasks
     FOR SELECT USING (
         EXISTS (
@@ -790,16 +794,18 @@ CREATE POLICY "Students can view their assigned tasks" ON tasks
         )
     );
 
--- Política para que tutores vean tareas de sus proyectos
-CREATE POLICY "Tutors can view tasks from their projects" ON tasks
-    FOR SELECT USING (
+-- Política para que estudiantes actualicen sus tareas asignadas
+CREATE POLICY "Students can update their assigned tasks" ON tasks
+    FOR UPDATE USING (
         EXISTS (
-            SELECT 1 FROM projects
-            WHERE projects.id = tasks.project_id
-            AND projects.tutor_id = public.user_id()
+            SELECT 1 FROM task_assignees
+            WHERE task_id = tasks.id
+            AND user_id = public.user_id()
         )
     );
 ```
+
+**Nota sobre tutores**: Aunque las políticas RLS permiten a los tutores ver las tareas de los proyectos que supervisan (para seguimiento y supervisión), las tareas son propiedad y responsabilidad exclusiva del estudiante. El tutor puede visualizar el progreso pero no puede crear, editar o gestionar tareas directamente.
 
 **Referencia de código:**
 - Archivo: `docs/base_datos/migraciones/20240815000004_configure_rls_fixed.sql`
@@ -807,20 +813,19 @@ CREATE POLICY "Tutors can view tasks from their projects" ON tasks
 
 ### 10.2. Verificación de Propiedad
 
-El sistema verifica que el usuario tenga permiso para modificar una tarea:
+El sistema verifica que el usuario tenga permiso para modificar una tarea. Las tareas son propiedad del estudiante y solo el estudiante asignado puede modificarlas:
 
 ```dart
-// Verificar que el usuario es el asignado o el tutor del proyecto
+// Verificar que el usuario es el asignado a la tarea
 final task = await getTask(taskId);
 if (task == null) {
   throw ValidationException('resource_not_found', ...);
 }
 
-// Verificar asignación o tutoría
+// Verificar asignación
 final isAssigned = await _isUserAssignedToTask(taskId, userId);
-final isTutor = await _isUserTutorOfProject(task.projectId, userId);
 
-if (!isAssigned && !isTutor) {
+if (!isAssigned) {
   throw AuthenticationException('unauthorized', ...);
 }
 ```
@@ -828,6 +833,8 @@ if (!isAssigned && !isTutor) {
 **Referencia de código:**
 - Archivo: `frontend/lib/services/tasks_service.dart`
 - Líneas: 400-500 (aproximadamente)
+
+**Nota**: Aunque las políticas RLS permiten a los tutores ver las tareas de sus proyectos para supervisión, las tareas son propiedad y responsabilidad del estudiante. El tutor puede visualizar el progreso pero no gestiona directamente las tareas.
 
 ---
 
@@ -849,12 +856,7 @@ if (!isAssigned && !isTutor) {
    ↓ Estado: under_review
    ↓ Movimiento a columna "En Revisión"
    ↓
-4. Tutor revisa tarea
-   ↓ Opciones:
-   ├─ Aprobar → Estado: completed
-   └─ Solicitar cambios → Estado: in_progress (vuelve al paso 2)
-   ↓
-5. Tarea completada
+4. Estudiante marca como completada
    ↓ Estado: completed
    ↓ Fecha de completado registrada
 ```

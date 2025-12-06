@@ -134,6 +134,7 @@ El formulario incluye los siguientes campos:
 - **Tipo de Proyecto**: Ejecución, Investigación, Bibliográfico, Gestión
 - **Objetivos**: Objetivos específicos del proyecto
 - **Año Académico**: Año académico del proyecto
+- **URL del Repositorio de GitHub**: URL del repositorio de GitHub asociado al anteproyecto (opcional, formato: `https://github.com/usuario/repositorio`)
 - **Hitos**: Resultados esperados con fechas
 
 ```dart
@@ -141,6 +142,7 @@ final TextEditingController _titleController = TextEditingController();
 final TextEditingController _descriptionController = TextEditingController();
 final TextEditingController _academicYearController = TextEditingController();
 final TextEditingController _objectivesController = TextEditingController();
+final TextEditingController _githubRepositoryController = TextEditingController();
 ProjectType? _projectType = ProjectType.execution;
 List<Hito> _hitos = [];
 ```
@@ -167,6 +169,9 @@ void _saveDraft() {
     status: AnteprojectStatus.draft, // Estado borrador
     academicYear: _academicYearController.text.trim(),
     objectives: _objectivesController.text.trim(),
+    githubRepositoryUrl: _githubRepositoryController.text.trim().isEmpty
+        ? null
+        : _githubRepositoryController.text.trim(),
     hitos: _hitos,
     // ...
   );
@@ -706,6 +711,7 @@ class Anteproject {
   final DateTime? reviewedAt;
   final int? projectId; // ID del proyecto creado cuando se aprueba
   final String? tutorComments;
+  final String? githubRepositoryUrl; // URL del repositorio de GitHub
   final DateTime createdAt;
   final DateTime updatedAt;
 }
