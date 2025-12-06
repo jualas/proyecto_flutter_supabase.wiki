@@ -63,8 +63,6 @@ enum TaskStatus {
 }
 ```
 
-**Nota:** Aunque el plan menciona un estado `blocked`, este no está implementado actualmente en el enum `TaskStatus`. Las tareas bloqueadas se pueden manejar mediante comentarios o etiquetas.
-
 ---
 
 ## 3. Creación de Tareas
