@@ -15,7 +15,6 @@
 #### 🟢 [Tutores](Guia-Tutores)
 - [Revisar Anteproyectos](Guia-Tutores#-fase-1-revisión-de-anteproyectos)
 - [Gestionar Estudiantes](Guia-Tutores#-mis-estudiantes)
-- [Asignar Tareas](Guia-Tutores#-fase-3-asignación-y-seguimiento-de-tareas)
 - [Flujo de Aprobación](Guia-Tutores#-flujo-de-aprobación)
 
 #### 🔴 [Administradores](Guia-Administradores)
@@ -71,5 +70,4 @@
 
 ---
 
-<small>📅 Actualizado: Nov 2025</small>
-
+<small>📅 Actualizado: Dic 2025</small>
