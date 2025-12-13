@@ -92,7 +92,7 @@ Documentación detallada de los flujos de trabajo y procesos del sistema:
 2. Consulta las **[Preguntas Frecuentes (FAQ)](FAQ)**
 3. Revisa la **[Guía de Inicio Rápido](Guia-Inicio-Rapido)**
 4. Contacta a tu **tutor o administrador**
-5. Reporta un problema en **[Issues](https://github.com/elmosca/proyecto_flutter_supabase/issues)**
+5. Contacta al administrador del sistema
 
 ### 📞 Canales de Soporte
 
@@ -172,7 +172,7 @@ Documentación detallada de los flujos de trabajo y procesos del sistema:
 
 ¿Encontraste útil esta documentación? ¿Tienes sugerencias de mejora?
 
-- Deja tus comentarios en [Issues](https://github.com/elmosca/proyecto_flutter_supabase/issues)
+- Visita el [repositorio del proyecto](https://github.com/elmosca/proyecto_flutter_supabase)
 - Contacta al equipo de desarrollo
 
 ---

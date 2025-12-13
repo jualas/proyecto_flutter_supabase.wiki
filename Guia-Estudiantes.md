@@ -603,7 +603,7 @@ Para problemas técnicos del sistema:
 
 **¿Cómo obtener soporte?**
 - Contacta al administrador del sistema
-- Reporta en [Issues del proyecto](https://github.com/elmosca/proyecto_flutter_supabase/issues)
+- Contacta al administrador del sistema
 
 ---
 
