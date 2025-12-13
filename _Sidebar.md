@@ -64,9 +64,9 @@
 
 ### 🔗 Enlaces
 
-- [🐛 Reportar Issue](https://github.com/USUARIO/REPO/issues)
-- [💬 Discusiones](https://github.com/USUARIO/REPO/discussions)
-- [📦 Repositorio](https://github.com/USUARIO/REPO)
+- [🐛 Reportar Issue](https://github.com/elmosca/proyecto_flutter_supabase/issues)
+- [💬 Discusiones](https://github.com/elmosca/proyecto_flutter_supabase/discussions)
+- [📦 Repositorio](https://github.com/elmosca/proyecto_flutter_supabase)
 
 ---
 
