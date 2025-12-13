@@ -1,6 +1,6 @@
 # Ciclo de Vida de la Tarea
 
-Aquí explico cómo funcionan las tareas, desde que el estudiante las crea hasta que las completa. Las tareas son las unidades de trabajo más pequeñas dentro de un proyecto.
+Aquí explico cómo funcionan las tareas, desde que el estudiante las crea hasta que las completa. Las tareas son las unidades de trabajo más pequeñas dentro de un proyecto y son gestionadas de forma autónoma por el estudiante.
 
 > Si necesitas más contexto sobre la arquitectura, echa un vistazo a [Arquitectura del Sistema](01-Arquitectura).
 
@@ -11,13 +11,14 @@ Aquí explico cómo funcionan las tareas, desde que el estudiante las crea hasta
 3.  Crear una tarea
 4.  Tablero Kanban
 5.  Mover tareas (Drag and Drop)
-6.  Asignación de tareas
 
 ---
 
 ## 1. ¿Qué son las Tareas?
 
-Las tareas son las unidades de trabajo más pequeñas del proyecto. El estudiante divide el proyecto en tareas para hacer un seguimiento más detallado del progreso.
+Las tareas son las unidades de trabajo más pequeñas del proyecto. El estudiante divide el proyecto en tareas para hacer un seguimiento más detallado de su progreso.
+
+**Importante:** Las tareas son una herramienta de organización personal del estudiante. El tutor no tiene acceso a las tareas ni al tablero Kanban. Es el estudiante quien decide cómo dividir su trabajo.
 
 Por ejemplo, si el proyecto es "Desarrollar una app móvil", las tareas podrían ser: "Diseñar la interfaz", "Implementar el login", "Crear la base de datos", etc.
 
@@ -31,12 +32,9 @@ Una tarea puede estar en uno de estos estados:
 | :--- | :--- | :--- |
 | **Pendiente** | `pending` | La tarea está pendiente de iniciar. Es el estado inicial. |
 | **En Progreso** | `in_progress` | La tarea está siendo trabajada actualmente. |
-| **En Revisión** | `under_review` | La tarea está completada y esperando revisión. |
-| **Completada** | `completed` | La tarea ha sido completada y revisada. |
+| **Completada** | `completed` | La tarea ha sido completada. |
 
 El enum en el código está en `frontend/lib/models/task.dart` (líneas 158-175).
-
-**Nota:** Aunque en el plan de documentación se mencionaba un estado `blocked`, este no está implementado actualmente. Las tareas bloqueadas se pueden gestionar mediante comentarios o etiquetas.
 
 ---
 
@@ -60,11 +58,7 @@ El formulario tiene estos campos:
 
 ### Estado inicial
 
-Cuando se crea una tarea, su estado inicial es `pending` (pendiente).
-
-### Asignación automática
-
-Cuando un estudiante crea una tarea, se asigna automáticamente a sí mismo. Esto se hace en el método `createTask()` del servicio `TasksService` (ver `frontend/lib/services/tasks_service.dart`, líneas 300-375).
+Cuando se crea una tarea, su estado inicial es `pending` (pendiente) y se asigna automáticamente al estudiante que la crea.
 
 ---
 
@@ -72,11 +66,12 @@ Cuando un estudiante crea una tarea, se asigna automáticamente a sí mismo. Est
 
 ### ¿Qué es el tablero Kanban?
 
-El tablero Kanban es una forma visual de organizar las tareas. Tiene cuatro columnas, una para cada estado:
+El tablero Kanban es una forma visual de organizar las tareas. Es una herramienta personal del estudiante para gestionar su trabajo de forma autónoma.
+
+Tiene tres columnas, una para cada estado:
 
 - **Pendiente (`pending`):** Tareas que todavía no se han empezado.
 - **En Progreso (`in_progress`):** Tareas en las que se está trabajando.
-- **En Revisión (`under_review`):** Tareas completadas que esperan revisión.
 - **Completada (`completed`):** Tareas terminadas.
 
 El estudiante puede ver todas sus tareas de un vistazo y saber en qué estado está cada una.
@@ -101,22 +96,6 @@ El UI se actualiza inmediatamente cuando el estudiante mueve una tarea, sin espe
 
 ---
 
-## 6. Asignación de Tareas
-
-### Asignación automática
-
-Cuando un estudiante crea una tarea, se asigna automáticamente a sí mismo.
-
-### Asignación manual
-
-El tutor o el estudiante pueden asignar tareas a otros usuarios mediante el método `assignUserToTask()` del servicio `TasksService`.
-
-### Desasignación
-
-Se puede quitar un usuario asignado de una tarea con el método `unassignUserFromTask()`.
-
----
-
 ## Conclusión
 
-Las tareas son la forma de dividir el trabajo del proyecto en partes manejables. El tablero Kanban permite visualizar el progreso de forma clara y sencilla, y el drag and drop hace que sea muy fácil actualizar el estado de las tareas.
+Las tareas son la forma de dividir el trabajo del proyecto en partes manejables. El estudiante las gestiona de forma autónoma, sin intervención del tutor. El tablero Kanban permite visualizar el progreso de forma clara y sencilla, y el drag and drop hace que sea muy fácil actualizar el estado de las tareas.

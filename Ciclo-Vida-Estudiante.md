@@ -163,7 +163,6 @@ Un proyecto puede tener estos estados:
 
 - **`planning`:** Planificación. El estudiante define las tareas y los hitos.
 - **`development`:** Desarrollo. El estudiante está trabajando en el proyecto.
-- **`review`:** Revisión. El estudiante ha pedido que el tutor revise el proyecto.
 - **`completed`:** Completado. El proyecto está terminado y entregado.
 
 ### Ver los proyectos
@@ -177,6 +176,8 @@ El estudiante puede ver sus proyectos desde el dashboard o desde la sección "Pr
 ### ¿Qué son las tareas?
 
 Las tareas son las unidades de trabajo más pequeñas del proyecto. El estudiante divide el proyecto en tareas para hacer un seguimiento más detallado del progreso.
+
+**Importante:** Las tareas son una herramienta de organización personal. El estudiante las gestiona de forma autónoma, sin intervención del tutor. El tutor no tiene acceso a las tareas ni al tablero Kanban.
 
 ### Crear una tarea
 
@@ -193,11 +194,10 @@ Cuando se crea una tarea, su estado inicial es `pending` (pendiente).
 
 ### Tablero Kanban
 
-El tablero Kanban es una forma visual de organizar las tareas. Tiene cuatro columnas:
+El tablero Kanban es una forma visual de organizar las tareas. Tiene tres columnas:
 
 - **Pendiente (`pending`):** Tareas que todavía no se han empezado.
 - **En Progreso (`in_progress`):** Tareas en las que se está trabajando.
-- **En Revisión (`under_review`):** Tareas completadas que esperan revisión.
 - **Completada (`completed`):** Tareas terminadas.
 
 El estudiante puede arrastrar y soltar las tareas entre columnas para cambiar su estado. Esto se hace con drag and drop, y cuando se suelta una tarea en otra columna, se actualiza su estado en la base de datos.
@@ -235,4 +235,4 @@ Cuando el tutor deja un comentario o cambia el estado de un anteproyecto, el est
 
 ## Conclusión
 
-Este es el flujo completo de un estudiante en la aplicación. Desde que hace login hasta que gestiona sus anteproyectos, proyectos y tareas. La idea es que todo sea lo más sencillo e intuitivo posible para que el estudiante pueda centrarse en su trabajo.
+Este es el flujo completo de un estudiante en la aplicación. Desde que hace login hasta que gestiona sus anteproyectos, proyectos y tareas. Las tareas son una herramienta personal de organización que el estudiante gestiona de forma autónoma.
