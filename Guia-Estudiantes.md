@@ -121,7 +121,7 @@ Tu vista inicial que te da la bienvenida y te orienta sobre los siguientes pasos
    - Tu nombre completo
    - Tu email
    - Tu especialidad (si está asignada)
-   - Tu año académico
+   - Tu año académico (Si no es el actual, verás un aviso de "Modo Solo Lectura")
 
 3. **Sección de Estadísticas (3 tarjetas):**
    - 📋 **Anteproyectos Pendientes**: Cuántos anteproyectos tienes esperando revisión
