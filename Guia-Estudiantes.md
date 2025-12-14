@@ -757,4 +757,3 @@ Ahora que conoces todas las herramientas y mejores prácticas, ¡es momento de c
 **📅 Última actualización**: Diciembre 2025  
 **⏱️ Tiempo de lectura**: 15 minutos  
 **📧 Soporte**: Contacta a tu tutor o administrador del sistema
-
