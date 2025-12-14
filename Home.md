@@ -147,7 +147,7 @@ Documentación detallada de los flujos de trabajo y procesos del sistema:
 ### Recursos Externos
 - [Documentación de Flutter](https://flutter.dev/docs)
 - [Documentación de Supabase](https://supabase.com/docs)
-- [Centro Educativo](https://www.cifpcarlos3.es/)
+- [Centro Educativo](https://cifpcarlos3.es/es)
 
 ### Plantillas
 - [Estructura del Anteproyecto](Guia-Estudiantes#fase-1-creación-del-anteproyecto)
