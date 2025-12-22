@@ -62,7 +62,7 @@
 
 ### 🔗 Enlaces
 
-- [📦 Repositorio](https://github.com/elmosca/proyecto_flutter_supabase)
+- [📦 Repositorio](https://github.com/jualas/proyecto_flutter_supabase)
 
 ---
 
